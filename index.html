@@ -149,6 +149,19 @@
       margin-top: 1em;
     }
 
+    #mentorship .content p {
+      margin: 0.1em 0;
+      font-size: 1em;
+    }
+
+    #mentorship .content img {
+      margin: 0.2em 0;
+    }
+
+    #mentorship .sub-collapsible {
+      margin-top: 1em;
+    }
+
     .outreach-flex {
       display: flex;
       flex-direction: row;
@@ -180,14 +193,17 @@
   <section id="about">
     <button class="collapsible">About</button>
     <div class="content">
-      <p>I'm a researcher studying how sensory input is transformed into actions and how action control shapes sensory and 
+      <p>I study how sensory input is transformed into actions and how action control shapes sensory and 
         cognitive representations in biological and artificial systems. 
-        My work combines machine learning with neuroscience to study these questions at the level of both theory and data.</p>
-      <p>I use statistics and machine learning to study hierarchical representations and task learning in models of natural and artificial intelligence. 
-        For my PhD at New York University, I worked with Eero Simoncelli and Cristina Savin on task-modulated and adapted visual processing (<a href="https://www.nature.com/articles/s41467-023-43432-7" target="_blank" rel="noopener noreferrer">NatComm23</a>), 
+        My work combines methods from machine learning and computational neuroscience to study these questions through theory and data analysis.</p>
+      <p>For my PhD at New York University, I worked with Eero Simoncelli and Cristina Savin 
+        on task-modulated and adapted visual processing (<a href="https://www.nature.com/articles/s41467-023-43432-7" target="_blank" rel="noopener noreferrer">NatComm23</a>), 
         with a focus on hierarchical information propagation (<a href="https://openreview.net/forum?id=Dx4J2qZows" target="_blank" rel="noopener noreferrer">NeurIPSWorkshop22</a>) 
         and functional stochastic neural modulation (<a href="https://papers.nips.cc/paper_files/paper/2019/hash/516b38afeee70474b04881a633728b15-Abstract.html" target="_blank" rel="noopener noreferrer">NeurIPS19</a>).</p>
-      <p>Currently, I am a research fellow at the Champalimaud Centre, 
+      <p>Currently, I am an independent researcher and a <a href="https://www.simonsfoundation.org/people/caroline-haimerl/" target="_blank" rel="noopener noreferrer"> Simons Transition to Independence Fellow</a> at the Champalimaud Research Centre in Lisbon, 
+        where I study how neural circuits and artificial agents flexibly adapt their computations to support multi-area, multiscale behavior. 
+        I combine circuit modeling, world-model learning, and reinforcement learning frameworks with experimental data analysis (more details below under Research).</p>
+        <!--<p>Currently, I am an independent research fellow at the Champalimaud Centre, 
         where I developed models of excitability-driven dynamic representations in biological recurrent networks 
         (with Christian Machens, <a href="https://www.biorxiv.org/content/10.1101/2025.07.23.666352v1" target="_blank" rel="noopener noreferrer">preprint</a>), 
         built a framework for learning world models from goal-directed action generation 
@@ -195,9 +211,12 @@
         studied how control and learning objectives shape multi-area brain computations 
         (with Filipe Rodrigues and Joe Paton, <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-neuro-112723-025348" target="_blank" rel="noopener noreferrer">AnnRevNeuro25</a>) 
         and developed a new theory for adapting world models for flexible task behavior through online data augmentation 
-        (with Daniel McNamee, <a href="https://openreview.net/forum?id=bciFaq9EKp" target="_blank" rel="noopener noreferrer">NeurIPSWorkshop24</a>).</p>
+        (with Daniel McNamee, <a href="https://openreview.net/forum?id=bciFaq9EKp" target="_blank" rel="noopener noreferrer">NeurIPSWorkshop24</a>).</p>-->
       <p>I enjoy collaborating with people and working in multidisciplinary and diverse environments. 
-        Outside of science, I love traveling and learning new languages, as well as dancing, which has been a lifelong passion.</p>
+        Outside of science, dance has been a lifelong passion of mine, and I enjoy contributing to initiatives connecting dance and science, 
+        including Opiyo Okach's <a href="https://www.fchampalimaud.org/metamersion-healing-algorithms" target="_blank" rel="noopener noreferrer">Psychoactive Surface Project</a> 
+        and an event for <a href="https://maat.pt/pt/event/maat-x-festival-cumplicidades" target="_blank" rel="noopener noreferrer">MAAT x Festival Cumplicidades</a> in Lisbon.
+      </p>
     </div>
   </section>
 
@@ -227,15 +246,6 @@
         <p>2015-2016 Research technician with Rosa Cossart & Arnaud Malvache @ INMED, FR</p>
         <p>2015 Research technician with Jason MacLean @ University of Chicago, US</p>
       </div>
-      <div class="cv-section">
-        <h3>Teaching & Mentoring</h3>
-        <p>2024 Teaching Assistant @ Cajal Computational Neuroscience Course</p>
-        <p>2022 Preschool Lecturer @ Cajal Computational Neuroscience Course</p>
-        <p>2020 Teacher @ Neuromatch Academy</p>
-        <p>2020 Teaching Assistant @ COSYNE tutorial</p>
-        <p>2019 Teaching Assistant @ New York University</p>
-        <p>2015 Teaching Assistant @ University of Vienna</p>
-      </div>
     </div>
   </section>
 
@@ -246,8 +256,8 @@
       <!-- Action representation -->
       <button class="sub-collapsible">Learning efficient action representations for flexible, robust behavior</button>
       <div class="content">
-        <p>with Joe Paton, Daniel McNamee</p>
-        <p>presented at COSYNE 2025, Janelia 2025</p>
+        <p>collaboration with Joe Paton, Daniel McNamee</p>
+        <!-- <p>presented at COSYNE 2025, Janelia 2025</p> -->
         <img src="graphics/compass.jpg" alt="Action representations" style="max-width: 100px; height: auto;">
         <p>Behavior unfolds across multiple spatiotemporal scales, from fast, direct control loops to slower, abstract planning. While low-level control is rooted in concrete, egocentric state-action mappings, long-term behavioral flexibility often relies on structured representations such as “world models”. However, the origins of these internal reference frames (RFs) – especially how they emerge from interaction with the environment and support concrete actions – remain underexplored. Here, we investigate whether structured world representations can emerge from the need to generate goal-directed behavior directly from high-dimensional sensory observations.</p>
       </div>
@@ -255,7 +265,7 @@
       <!-- Control and Learning across brain circuits -->
       <button class="sub-collapsible">Control and Learning across brain circuits</button>
       <div class="content">
-        <p>with Filipe S. Rodrigues, Joseph J. Paton</p>
+        <p>collaboration with Filipe S. Rodrigues, Joseph J. Paton</p>
         <p>published in <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-neuro-112723-025348" target="_blank">Annual Review of Neuroscience 2025</a></p>
         <img src="graphics/revs.png" alt="Control and Learning" style="max-width: 400px; height: auto;">
         <p>Because organisms are able to sense its passage, it is perhaps tempting to treat time as a sensory modality, akin to vision or audition. Indeed, certain features of sensory estimation, such as Weber's law, apply to timing and sensation alike. However, from an organismal perspective, time is a derived feature of other signals, not a stimulus that can be readily transduced by sensory receptors. Its importance for biology lies in the fact that the physical world comprises a complex dynamical system. The multiscale spatiotemporal structure of sensory and internally generated signals within an organism is the informational fabric underlying its ability to control behavior. Viewed this way, temporal computations assume a more fundamental role than is implied by treating time as just another element of the experienced world. Thus, in this review we focus on temporal processing as a means of approaching the more general problem of how the nervous system produces adaptive behavior.</p>
@@ -264,19 +274,11 @@
       <!-- Online experiential augmentations in predictive learning -->
       <button class="sub-collapsible">Online experiential augmentations in predictive learning of world structure</button>
       <div class="content">
-        <p>with Daniel McNamee</p>
+        <p>collaboration with Daniel McNamee</p>
         <p>published in <a href="https://openreview.net/forum?id=bciFaq9EKp" target="_blank">NeurIPS Workshop 2024</a></p>
         <p>presented at RLDM 2025</p>
         <img src="graphics/online.png" alt="Experiential Augmentation" style="max-width: 700px; height: auto;">
         <p>Data augmentation is a powerful tool for improving generalization in machine learning, particularly in data-sparse regimes and large models. However, its use in biological systems remains poorly understood. We propose a biologically inspired framework for experiential augmentation, where an agent autonomously transforms recent experiences into useful training examples during closed-loop interaction with dynamic environments. A simple timing mechanism—potentially linked to serotonergic signaling—regulates when to learn from augmented experiences to balance generalization, novelty adaptation, and memory preservation. In both gridworld and ProcGen CoinRun environments, augmentations triggered by internal state-prediction errors outperform random augmentations, demonstrating the benefits of timing and biological grounding. This work highlights how real-time, self-regulated augmentation can enhance online learning under uncertainty.</p>
-      </div>
-
-      <!-- Hierarchical representations for parallel learning -->
-      <button class="sub-collapsible">Hierarchical representations for parallel learning</button>
-      <div class="content">
-        <p>with Franzisco Azevedo, Joseph Paton</p>
-        <img src="graphics/hierarchy.png" alt="Hierarchical Representations" style="max-width: 700px; height: auto;">
-        <p>In this project we investigate how complex, flexible behavior is enabled by hierarchical representations and parallel learning in corticostriatal circuitry. We use reinforcement learning and control theory together with modular neural network models to explain the representations and the behavior that stems from objectives that span mutliple spatiotemporal scales. In collaboration with experimentalists in the Paton lab, we analyse neural and behavioral data to test our theory-driven models.</p>
       </div>
 
       <!-- Representational Drift without Synaptic Plasticity -->
@@ -320,7 +322,43 @@
       </div>
 
     </div>
-  </section>  
+  </section>
+
+  <section id="mentorship">
+    <button class="collapsible">Student Mentorship</button>
+    <div class="content">
+
+      <!-- Hierarchical representations for parallel learning -->
+      <button class="sub-collapsible">Parallel spatial learning in cortico-basal ganglia circuits</button>
+      <div class="content">
+        <p>Francisco Azevedo, doctoral student, collaboration with Joe Paton</p>
+        <img src="graphics/hierarchy.png" alt="Hierarchical Representations" style="max-width: 700px; height: auto;">
+        <p>Francisco investigates how flexible spatial behavior involving egocentric and allocentric learning strategies is implemented through corticostriatal circuitry. This project involves reinforcement learning theory, simulations, and neural experiments with context-dependent task behavior.</p>
+      </div>
+
+      <!-- Sequential vs parallel processing in neural network models -->
+      <button class="sub-collapsible">Sequential vs. parallel processing in neural network models of the brain</button>
+      <div class="content">
+        <p>Marcel Graetz, doctoral student, collaboration with Daniel McNamee and Alfonso Renart</p>
+        <p>Marcel studies how sequential and parallel processing arise as distinct cognitive strategies in neural network models of the brain, and how these strategies trade off in supporting flexible task performance. He investigates this question in the context of visual search and a range of other cognitive tasks, aiming to understand when and why the brain relies on one strategy over the other.</p>
+      </div>
+
+      <!-- Emergence of state and action representations -->
+      <button class="sub-collapsible">Emergence of state and action representations in neural networks</button>
+      <div class="content">
+        <p>Jannek Schaffert, master's student</p>
+        <p>Jannek studied how state and action representations emerge in neural networks, and how this depends on network architecture, learning regime (rich vs. lazy), and the structure of the training data. This project sheds light on the inductive biases that shape what kind of representations networks learn, connecting to broader questions about how representational geometry supports flexible behavior.</p>
+      </div>
+
+      <!-- Predictive neural networks in spatial reinforcement learning -->
+      <button class="sub-collapsible">Predictive neural networks in spatial reinforcement learning tasks</button>
+      <div class="content">
+        <p>Tiago Sousa, <a href="https://www.simonsfoundation.org/grant/shenoy-undergraduate-research-fellowship-in-neuroscience-surfin/" target="_blank" rel="noopener noreferrer">Simons Undergraduate Research Fellow in Neuroscience (SURFiN)</a></p>
+        <p>Tiago is investigating how neural networks trained on predictive objectives can support spatial reinforcement learning, studying how agents learn internal representations of space that anticipate future states to guide navigation and decision-making. </p>
+      </div>
+
+    </div>
+  </section>
 
   <section id="outreach">
     <button class="collapsible">Outreach & Teaching Highlights</button>
@@ -329,12 +367,25 @@
         <img src="graphics/outreach.jpg" alt="Outreach work"
              style="width: 200px; border-radius: 8px; box-shadow: 0 0 8px rgba(255,255,255,0.2); margin-right: 1.5em;">
         <div>
+          <p>I believe that for science to have a meaningful and widespread impact, it must be pursued by a diverse community of scientists who bring forth a spectrum of perspectives, ideas, and approaches.
+            I am committed to building and strengthening this community through accessible education (e.g. volunteer work at the <a href="https://namgon.org/" target="_blank" rel="noopener noreferrer">Pal Ewam Namgyal monastic school</a> in Nepal 
+            or teaching at the <a href="https://neuromatch.io/" target="_blank" rel="noopener noreferrer">Neuromatch Academy</a> ),
+            visible role models (e.g. participation in <a href="https://x.com/lisbonsoapbox?lang=en" target="_blank" rel="noopener noreferrer">Soapbox Science</a>), 
+            and organization of community events (e.g. co-founding the Women in Science initative at the Champalimaud Research Centre).</p>
+          <p>I have taught and prepared courses as a Teaching Assistant at New York University (2019), 
+            the University of Vienna (2015), the Cajal Computational Neuroscience Course (2022\&2024), and various workshops and seminars.</p>
           <p>
             <strong>Soapbox Science</strong><br>
             Promoting public visibility of diversity in science is fundamental. I participated in 
             <a href="https://x.com/lisbonsoapbox?lang=en" target="_blank" rel="noopener noreferrer">Soapbox Science</a>, 
             an organization that promotes science and diversity by connecting women and non-binary people in science to the public. 
             I spoke about visual neuroscience at the FIC.A science festival in Oeiras, Portugal.
+          </p>
+          <p>
+            <strong>MAAT x Festival Cumplicidades</strong><br>
+            I worked with dancers and choreographers 
+            developing an art exhibition at the <a href="https://maat.pt/pt/event/maat-x-festival-cumplicidades" target="_blank" rel="noopener noreferrer">MAAT x Festival Cumplicidades</a>
+            in Lisbon, Portugal, exploring how movement and the brain inform one another and bringing that dialogue between art and science to a broader public audience.
           </p>
           <p>
             <strong>Neuromatch Academy</strong><br>
